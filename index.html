@@ -3,8 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mateus dos Anjos | Advocacia Criminal e do Consumidor em Salvador/BA</title>
-<meta name="description" content="Advocacia criminal e do consumidor em Salvador/BA. Plantão criminal 24h, audiência de custódia, habeas corpus, contas bloqueadas e problemas com Instagram e WhatsApp. OAB/BA 66.310.">
+<title>Mateus dos Anjos | Advocacia e Consultoria Jurídica em Salvador/BA</title>
+<meta name="description" content="Mateus dos Anjos, Advocacia e Consultoria Jurídica em Salvador/BA. Advocacia criminal e do consumidor, Plantão criminal 24h, audiência de custódia, habeas corpus, contas bloqueadas e problemas com Instagram e WhatsApp. OAB/BA 66.310.">
+<link rel="icon" type="image/jpeg" href="assets/logo-marca.jpg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mateus dos Anjos | Advocacia e Consultoria Jurídica em Salvador/BA">
+<meta property="og:description" content="Plantão criminal 24h, audiência de custódia, habeas corpus, contas bloqueadas e problemas com Instagram e WhatsApp.">
+<meta property="og:image" content="https://previa-mateus-anjos.vercel.app/assets/logo.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://previa-mateus-anjos.vercel.app/assets/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -25,7 +32,8 @@ section{padding:72px 0}
 .btn.ghost{background:transparent;color:var(--text);border-color:var(--line)}
 header{position:sticky;top:0;z-index:50;background:rgba(12,10,7,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .hbar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 0;min-width:0}
-.brand{min-width:0}
+.brand{display:flex;align-items:center;gap:11px;min-width:0}
+.brand-logo{width:92px;height:auto;flex:none;mix-blend-mode:screen}
 .brand b{font-family:'Fraunces',serif;font-size:19px;display:block;line-height:1.15;white-space:nowrap}
 .brand span{font-size:11.5px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
 .hbar .btn{padding:10px 18px;font-size:14px}
@@ -36,7 +44,8 @@ header{position:sticky;top:0;z-index:50;background:rgba(12,10,7,.92);backdrop-fi
 h1{font-size:clamp(38px,7.4vw,64px)}
 .hero p.lead{color:var(--muted);font-size:17.5px;margin:20px 0 28px;max-width:34em}
 .hero-cta{display:flex;flex-wrap:wrap;gap:12px}
-.hero-panel{border:1px solid var(--line);border-radius:999px 999px 22px 22px;background:linear-gradient(180deg,#241b0e,#14100a);padding:52px 34px 34px;text-align:center}
+.hero-panel{border:1px solid var(--line);border-radius:999px 999px 22px 22px;background:linear-gradient(180deg,#241b0e,#14100a);padding:42px 34px 34px;text-align:center}
+.hero-logo{width:min(340px,100%);height:auto;margin:0 auto 24px;mix-blend-mode:screen}
 .hero-panel .scales{width:64px;height:64px;margin:0 auto 18px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--accent2)}
 .hero-panel .scales svg{width:32px;height:32px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .hero-panel h2{font-size:clamp(26px,4.6vw,34px)}
@@ -95,6 +104,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 110px;color:var(--muted);
 .foot-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
 footer b{color:var(--text);font-family:'Fraunces',serif;font-size:18px;display:block;margin-bottom:8px}
 footer a{display:block;padding:3px 0}
+.footer-logo{width:220px;max-width:100%;height:auto;margin-bottom:14px;mix-blend-mode:screen}
 .foot-note{margin-top:30px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px}
 .float{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 28px rgba(0,0,0,.45)}
 .float svg{width:30px;height:30px;fill:#fff}
@@ -109,9 +119,12 @@ footer a{display:block;padding:3px 0}
 }
 @media(max-width:560px){
  .faixa-grid{grid-template-columns:minmax(0,1fr);gap:16px}
- .brand b{font-size:16.5px}
- .brand span{font-size:10.5px}
- .hbar .btn{padding:9px 14px;font-size:13px}
+ .brand{gap:8px}
+ .brand-logo{width:68px}
+ .brand b{font-size:15px}
+ .brand span{font-size:9.5px;white-space:normal;line-height:1.25;display:block}
+ .hbar{gap:10px}
+ .hbar .btn{padding:9px 12px;font-size:13px}
  .hero-cta .btn{flex:1 1 auto;padding-inline:16px}
 }
 </style>
@@ -119,7 +132,7 @@ footer a{display:block;padding:3px 0}
 <body>
 <header>
  <div class="wrap hbar">
-  <div class="brand"><b>Dr. Mateus dos Anjos</b><span>Criminal/Consumidor · OAB/BA 66.310</span></div>
+  <div class="brand"><img class="brand-logo" src="assets/logo-marca.jpg" alt="Logo Mateus dos Anjos"><div><b>Mateus dos Anjos</b><span>Advocacia e Consultoria Jurídica · OAB/BA 66.310</span></div></div>
   <a class="btn" href="https://wa.me/5571988473053?text=Ol%C3%A1%2C%20doutor.%20Preciso%20de%20orienta%C3%A7%C3%A3o%20em%20um%20caso%20criminal.">WhatsApp</a>
  </div>
 </header>
@@ -128,14 +141,14 @@ footer a{display:block;padding:3px 0}
   <div>
    <span class="seal"><i></i> Plantão criminal 24h · Salvador/BA</span>
    <h1>Defesa criminal quando cada minuto <em>importa</em></h1>
-   <p class="lead">Advocacia criminal em Salvador, com plantão 24 horas para prisão em flagrante e casos urgentes. Também atuação no Direito do Consumidor, em contas bloqueadas e problemas com Instagram e WhatsApp.</p>
+   <p class="lead">Mateus dos Anjos, Advocacia e Consultoria Jurídica em Salvador, com atuação criminal e plantão 24 horas para prisão em flagrante e casos urgentes. Também atuação no Direito do Consumidor, em contas bloqueadas e problemas com Instagram e WhatsApp.</p>
    <div class="hero-cta">
     <a class="btn" href="https://wa.me/5571988473053?text=Ol%C3%A1%2C%20doutor.%20Preciso%20de%20orienta%C3%A7%C3%A3o%20em%20um%20caso%20criminal.">Chamar no WhatsApp</a>
     <a class="btn ghost" href="#areas">Conheça as áreas</a>
    </div>
   </div>
   <div class="hero-panel">
-   <span class="scales"><svg viewBox="0 0 24 24"><path d="M12 3v18"/><path d="M8 21h8"/><path d="M5 6h14"/><path d="m5 6-2.5 6a3.5 3.5 0 0 0 5 0L5 6Z"/><path d="m19 6-2.5 6a3.5 3.5 0 0 0 5 0L19 6Z"/></svg></span>
+   <img class="hero-logo" src="assets/logo.jpg" alt="Mateus dos Anjos — Advocacia e Consultoria Jurídica">
    <h2>Plantão criminal <em>24 horas</em></h2>
    <p>Atendimento imediato para prisão em flagrante e casos urgentes, a qualquer hora.</p>
    <ul>
@@ -151,7 +164,7 @@ footer a{display:block;padding:3px 0}
 <div class="faixa">
  <div class="wrap faixa-grid">
   <div class="faixa-item"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><b>Plantão criminal 24h</b><span>Atendimento imediato, a qualquer hora</span></div></div>
-  <div class="faixa-item"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span><div><b>Salvador/BA</b><span>Advocacia criminal na capital baiana</span></div></div>
+  <div class="faixa-item"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span><div><b>Salvador/BA</b><span>Advocacia e Consultoria Jurídica na capital baiana</span></div></div>
   <div class="faixa-item"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v18"/><path d="M8 21h8"/><path d="M5 6h14"/><path d="m5 6-2.5 6a3.5 3.5 0 0 0 5 0L5 6Z"/><path d="m19 6-2.5 6a3.5 3.5 0 0 0 5 0L19 6Z"/></svg></span><div><b>Criminal e consumidor</b><span>Flagrante, custódia e contas bloqueadas</span></div></div>
  </div>
 </div>
@@ -189,12 +202,12 @@ footer a{display:block;padding:3px 0}
   <figure class="sobre-panel">
    <span class="scales"><svg viewBox="0 0 24 24"><path d="M12 3v18"/><path d="M8 21h8"/><path d="M5 6h14"/><path d="m5 6-2.5 6a3.5 3.5 0 0 0 5 0L5 6Z"/><path d="m19 6-2.5 6a3.5 3.5 0 0 0 5 0L19 6Z"/></svg></span>
    <blockquote>“Agilidade, técnica e compromisso com a sua <em>liberdade</em>.”</blockquote>
-   <figcaption>Dr. Mateus dos Anjos · OAB/BA 66.310 · Salvador/BA</figcaption>
+   <figcaption>Mateus dos Anjos · Advocacia e Consultoria Jurídica · OAB/BA 66.310 · Salvador/BA</figcaption>
   </figure>
   <div>
    <p class="label">Sobre</p>
    <h2>Criminal e consumidor, com técnica e <em>presença</em></h2>
-   <p>O Dr. Mateus dos Anjos atua na advocacia criminal em Salvador/BA, com plantão 24 horas para prisão em flagrante e casos urgentes, audiência de custódia, pedido de liberdade provisória e habeas corpus. Também atua no Direito do Consumidor, principalmente em contas bloqueadas, problemas com Instagram e WhatsApp e demais causas de consumo.</p>
+   <p>Mateus dos Anjos, Advocacia e Consultoria Jurídica, atua na área criminal em Salvador/BA, com plantão 24 horas para prisão em flagrante e casos urgentes, audiência de custódia, pedido de liberdade provisória e habeas corpus. Também atua no Direito do Consumidor, principalmente em contas bloqueadas, problemas com Instagram e WhatsApp e demais causas de consumo.</p>
    <ul class="checks">
     <li><svg viewBox="0 0 24 24"><path d="m4 12.5 5 5L20 6.5"/></svg> Plantão criminal 24 horas</li>
     <li><svg viewBox="0 0 24 24"><path d="m4 12.5 5 5L20 6.5"/></svg> Atendimento imediato em casos urgentes</li>
@@ -233,7 +246,7 @@ footer a{display:block;padding:3px 0}
  <div class="wrap">
   <p class="label">Contato</p>
   <h2>Sua liberdade merece defesa <em>imediata</em></h2>
-  <p>Plantão criminal 24 horas em Salvador/BA e atuação no Direito do Consumidor, em contas bloqueadas e problemas com Instagram e WhatsApp.</p>
+  <p>Mateus dos Anjos, Advocacia e Consultoria Jurídica. Plantão criminal 24 horas em Salvador/BA e atuação no Direito do Consumidor, em contas bloqueadas e problemas com Instagram e WhatsApp.</p>
   <a class="btn" href="https://wa.me/5571988473053?text=Ol%C3%A1%2C%20doutor.%20Preciso%20de%20orienta%C3%A7%C3%A3o%20em%20um%20caso%20criminal.">Chamar no WhatsApp</a>
   <div class="info">
    <span><b>WhatsApp</b> (71) 98847-3053</span>
@@ -252,7 +265,7 @@ footer a{display:block;padding:3px 0}
 <footer>
  <div class="wrap">
   <div class="foot-grid">
-   <div><b>Dr. Mateus dos Anjos</b>Advocacia criminal e do consumidor em Salvador/BA. Plantão 24h e contas bloqueadas.</div>
+   <div><img class="footer-logo" src="assets/logo.jpg" alt="Mateus dos Anjos — Advocacia e Consultoria Jurídica">Mateus dos Anjos, Advocacia e Consultoria Jurídica em Salvador/BA. Criminal, consumidor, plantão 24h e contas bloqueadas.</div>
    <div><b>Navegação</b><a href="#areas">Áreas de atuação</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div>
    <div><b>Contato</b><a href="https://wa.me/5571988473053">WhatsApp (71) 98847-3053</a><a href="https://www.instagram.com/mateusanjos.adv">@mateusanjos.adv</a><span>OAB/BA 66.310</span></div>
   </div>
